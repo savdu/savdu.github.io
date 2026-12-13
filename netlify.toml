@@ -5,3 +5,8 @@
   from = "/api/thoughts"
   to = "/.netlify/functions/thoughts"
   status = 200
+
+[[redirects]]
+  from = "/api/print-queue"
+  to = "/.netlify/functions/print-queue"
+  status = 200
